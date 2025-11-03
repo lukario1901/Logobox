@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Admin - Logobox</title><link rel="stylesheet" href="./style.css" /></head>
+<body>
+<header><h1>Admin</h1></header>
+<main>
+  <h2>Upload neuer Version</h2>
+  <p>Zum Hochladen neuer Versionen: <strong>Bitte GitHub Releases nutzen</strong>.</p>
+  <ol>
+    <li>Gehe zu deinem GitHub Repo → Releases → Draft a new release</li>
+    <li>Tag version: z.B. v1.1.0</li>
+    <li>Upload die EXE (drag & drop)</li>
+    <li>Publish release</li>
+  </ol>
+  <p>Nach Publish erscheint die neue Version automatisch hier.</p>
+  <p><a id="gh" href="#" target="_blank">Open GitHub Releases</a></p>
+</main>
+<script>
+  document.getElementById("gh").href = "https://github.com/lukario1901/Logobox/releases";
+</script>
+</body>
+</html>
